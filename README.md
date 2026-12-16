@@ -2,7 +2,7 @@
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 **Verdict: `C_COMPUTE`** on both protected test sets · primary endpoint **FAILED** ·
-**External replications: 0** · Model calls: 0 · Organization: FIRME AI CORPORATION
+**External verification of this repository: open** · Model calls: 0 · Organization: FIRME AI CORPORATION
 
 ## 1. Abstract
 RSI-LINEAGE-1 found that generational mechanism search on CAIN-RSI-Bench v1 was matched by
@@ -110,3 +110,6 @@ Run: ~66 s, ~96 MB RAM; verify: ~60 s; disk < 5 MB. No network, no model calls, 
 
 An integrity seal is not scientific truth. Independent replications are recorded only when an
 unaffiliated party completes the replay. **Status: AGI NOT ESTABLISHED · RSI EXPERIMENTAL · LEVEL E NOT ESTABLISHED.**
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
